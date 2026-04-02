@@ -30,3 +30,7 @@
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+
+### Connect
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail)](mailto:madirajurithvik01@gmail.com)
+![](https://komarev.com/ghpvc/?username=rmadiraju07&style=flat-square)
